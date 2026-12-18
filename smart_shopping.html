@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Shopping</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+        header {
+            background: #ff5722;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+        }
+        .banner {
+            background: #ffe0b2;
+            padding: 50px;
+            text-align: center;
+        }
+        .banner h1 {
+            color: #e65100;
+            font-size: 40px;
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+        .card {
+            background: white;
+            width: 200px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #ccc;
+        }
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: contain;
+        }
+        button {
+            background: #ff5722;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🛍 SMART SHOPPING</h1>
+        <p>Your Favourite Online Shopping Store</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="banner" id="home">
+        <h1>Big Shopping Festival!</h1>
+        <h2>Up to 50% Discount</h2>
+        <p>Shop More, Save More!</p>
+        <button onclick="alert('Welcome to Smart Shopping!')">Shop Now</button>
+    </div>
+
+    <h2 style="text-align:center;" id="products">Our Products</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="https://placehold.co/200x140?text=Mobile" alt="Mobile">
+            <h3>Smart Phone</h3>
+            <p>Price: ₹15,000</p>
+            <button onclick="buy('Smart Phone')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/200x140?text=Laptop" alt="Laptop">
+            <h3>Laptop</h3>
+            <p>Price: ₹45,000</p>
+            <button onclick="buy('Laptop')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/200x140?text=Headphones" alt="Headphones">
+            <h3>Headphones</h3>
+            <p>Price: ₹2,000</p>
+            <button onclick="buy('Headphones')">Buy Now</button>
+        </div>
+    </div>
+
+    <div class="banner" id="offers">
+        <h1>Special Offers!</h1>
+        <p>Enjoy exciting discounts on selected products.</p>
+    </div>
+
+    <div style="text-align:center; padding:25px;" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: smartshop@gmail.com</p>
+        <p>Phone: 9876543210</p>
+    </div>
+
+    <footer>
+        <p>© 2026 Smart Shopping. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function buy(product) {
+            alert("You selected: " + product);
+        }
+    </script>
+</body>
+</html>
